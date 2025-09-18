@@ -1,5 +1,20 @@
 import { Button } from '@/components/ui/button';
 
+interface ServiceCard {
+  icon: string;
+  title: string;
+  animationClass: string;
+}
+
+const serviceCards: ServiceCard[] = [
+  { icon: "🎥", title: "Photography & Video", animationClass: "animate-float" },
+  { icon: "🎨", title: "Branding & Design", animationClass: "animate-float-delayed" },
+  { icon: "✍️", title: "Content Creation", animationClass: "animate-float-slow" },
+  { icon: "🤖", title: "Custom GPTs", animationClass: "animate-float" },
+  { icon: "⚙️", title: "Automations", animationClass: "animate-float-delayed" },
+  { icon: "🌐", title: "Landing Pages", animationClass: "animate-float-slow" }
+];
+
 export default function Hero() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -12,19 +27,42 @@ export default function Hero() {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden text-center">
       {/* Background Gradient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-        <div className="absolute w-[800px] h-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-tr from-primary via-chart-2 to-chart-3 opacity-10 blur-3xl" />
+        <div className="absolute w-[800px] h-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-tr from-chart-2 via-chart-3 to-primary opacity-10 blur-3xl" />
       </div>
       
       <div className="container relative z-10 mx-auto px-6 py-32">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight bg-clip-text text-transparent bg-gradient-to-br from-foreground to-muted-foreground mb-6">
-            Creative systems, made simple.
+            Creative Systems, made simple.
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
             Hi, I'm fab[IA]na.<br />
-            I believe creativity and technology are not opposites — they're partners.<br />
+            I believe creativity and technology are not opposites, they're partners.<br />
             My work blends photography, video, design, automation and artificial intelligence to build solutions that are practical, human, and future-ready.
           </p>
+          
+          {/* Floating Service Cards */}
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-12">
+            {serviceCards.map((service, index) => (
+              <div
+                key={index}
+                className={`group relative p-4 bg-gradient-to-br from-card/50 to-card/30 backdrop-blur-sm border border-primary/20 rounded-xl hover:border-primary/40 hover:shadow-lg hover:shadow-primary/20 hover:-translate-y-2 transition-all duration-300 cursor-pointer ${service.animationClass}`}
+                data-testid={`service-card-${service.title.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
+              >
+                {/* Glowing border effect */}
+                <div className="absolute inset-0 bg-gradient-to-br from-chart-2/10 via-chart-3/10 to-primary/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
+                
+                <div className="text-center">
+                  <div className="text-3xl mb-2">{service.icon}</div>
+                  <p className="text-sm font-medium text-foreground group-hover:text-primary transition-colors">
+                    {service.title}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button
               onClick={() => scrollToSection('projects')}
