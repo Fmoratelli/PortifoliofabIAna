@@ -1,0 +1,50 @@
+I want to create a personal creative portfolio website for **fab[IA]na**, inspired by modern dark UI portfolio designs with gradient highlights (like the one I showed you). Please use **HTML + TailwindCSS**, with smooth hover effects, rounded corners, and elegant typography.
+
+Here’s the structure I need:
+
+1. **Hero Section**
+   - Dark background with subtle gradients
+   - Title: “Welcome to fab[IA]na’s creative universe”
+   - Subtitle: “I create complete digital systems that combine photography, design, video, and artificial intelligence — helping creators and entrepreneurs shine online.”
+   - Two buttons: “Explore My Work” and “Let’s Connect”
+
+2. **Featured Case Studies**
+   - Section title: “Selected Projects”
+   - Grid or stacked cards for portfolio cases
+   - Example case:
+     - Title: “Ana L. – Independent Artist”
+     - Subtitle: “Full creative setup: photos, video, branding, GPT assistant & landing page”
+     - Button: “View Case Study”
+   - Add 2–3 placeholder projects in the same style
+
+3. **About Me Section**
+   - Title: “The story of fab[IA]na”
+   - Short paragraph: “I’m a creative strategist who blends artistry and AI. From cameras to code, I build complete ecosystems that simplify routines and amplify digital presence. My approach is practical, human, and future-ready.”
+   - Optional visual placeholder (photo, avatar, or illustration)
+
+4. **Beyond Portfolio**
+   - A playful section with small cards, for example:
+     - “Currently Reading” → (placeholder book cover)
+     - “My Tech Stack” → icons of tools (Figma, Tailwind, GPT, Notion, etc.)
+     - “In Persona” → placeholder for a fun fact, location, or vibe
+     - Links to social media icons (Instagram, LinkedIn, YouTube)
+
+5. **Work Process / Methodology**
+   - Title: “How I Work”
+   - Four steps with icons:
+     - Discovery → Strategy → Creation → Launch & Learn
+   - Short descriptions for each step
+
+6. **Contact Section**
+   - Call to action: “Let’s Connect and Create Something Meaningful”
+   - Button linking to WhatsApp: “Message fab[IA]na on WhatsApp”
+
+7. **Footer**
+   - Minimal dark footer
+   - Text: “© 2025 fab[IA]na. Crafted with creativity & AI.”
+
+✨ Design notes:
+- Dark theme with green/cyan/purple gradient accents
+- Cards with glowing hover states
+- Smooth section spacing, modern and elegant look
+- Responsive layout for desktop and mobile
