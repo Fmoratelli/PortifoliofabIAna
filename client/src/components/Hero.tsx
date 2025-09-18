@@ -1,18 +1,19 @@
 import { Button } from '@/components/ui/button';
+import { Camera, Palette, PenTool, Bot, Settings, Globe } from 'lucide-react';
 
 interface ServiceCard {
-  icon: string;
+  icon: React.ComponentType<{ className?: string }>;
   title: string;
   animationClass: string;
 }
 
 const serviceCards: ServiceCard[] = [
-  { icon: "🎥", title: "Photography & Video", animationClass: "animate-float" },
-  { icon: "🎨", title: "Branding & Design", animationClass: "animate-float-delayed" },
-  { icon: "✍️", title: "Content Creation", animationClass: "animate-float-slow" },
-  { icon: "🤖", title: "Custom GPTs", animationClass: "animate-float" },
-  { icon: "⚙️", title: "Automations", animationClass: "animate-float-delayed" },
-  { icon: "🌐", title: "Landing Pages", animationClass: "animate-float-slow" }
+  { icon: Camera, title: "Photography & Video", animationClass: "animate-float" },
+  { icon: Palette, title: "Branding & Design", animationClass: "animate-float-delayed" },
+  { icon: PenTool, title: "Content Creation", animationClass: "animate-float-slow" },
+  { icon: Bot, title: "Custom GPTs", animationClass: "animate-float" },
+  { icon: Settings, title: "Automations", animationClass: "animate-float-delayed" },
+  { icon: Globe, title: "Landing Pages", animationClass: "animate-float-slow" }
 ];
 
 export default function Hero() {
@@ -53,7 +54,9 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-br from-chart-2/10 via-chart-3/10 to-primary/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
                 
                 <div className="text-center">
-                  <div className="text-3xl mb-2">{service.icon}</div>
+                  <div className="flex justify-center mb-3">
+                    <service.icon className="w-8 h-8 text-primary group-hover:text-chart-2 transition-colors" />
+                  </div>
                   <p className="text-sm font-medium text-foreground group-hover:text-primary transition-colors">
                     {service.title}
                   </p>
