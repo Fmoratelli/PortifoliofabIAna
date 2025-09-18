@@ -55,7 +55,7 @@ export default function Hero() {
                 
                 <div className="text-center">
                   <div className="flex justify-center mb-3">
-                    <service.icon className="w-8 h-8 text-primary group-hover:text-chart-2 transition-colors" />
+                    {<service.icon className="w-8 h-8 text-primary group-hover:text-chart-2 transition-colors" />}
                   </div>
                   <p className="text-sm font-medium text-foreground group-hover:text-primary transition-colors">
                     {service.title}
