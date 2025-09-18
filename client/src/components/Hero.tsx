@@ -21,7 +21,9 @@ export default function Hero() {
             Creative systems, made simple.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
-            I create complete digital systems that combine photography, design, video, and artificial intelligence — helping creators and entrepreneurs shine online.
+            Hi, I'm fab[IA]na.<br />
+            I believe creativity and technology are not opposites — they're partners.<br />
+            My work blends photography, video, design, automation and artificial intelligence to build solutions that are practical, human, and future-ready.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button
