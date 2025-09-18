@@ -18,7 +18,7 @@ export default function Hero() {
       <div className="container relative z-10 mx-auto px-6 py-32">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight bg-clip-text text-transparent bg-gradient-to-br from-foreground to-muted-foreground mb-6">
-            Welcome to fab<span className="text-primary">[IA]</span>na's creative universe
+            Creative systems, made simple.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
             I create complete digital systems that combine photography, design, video, and artificial intelligence — helping creators and entrepreneurs shine online.
