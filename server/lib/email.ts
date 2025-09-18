@@ -34,13 +34,13 @@ export async function sendEmail(params: EmailParams): Promise<boolean> {
 
 // Template for contact form notifications
 export async function sendContactNotification(
-  contactData: { name: string; email: string; subject?: string; message: string; contactMethod: string }
+  contactData: { name: string; email: string; subject?: string | null; message: string; contactMethod?: string | null }
 ): Promise<boolean> {
   const htmlContent = `
     <h2>New Contact Form Submission</h2>
     <p><strong>Name:</strong> ${contactData.name}</p>
     <p><strong>Email:</strong> ${contactData.email}</p>
-    <p><strong>Preferred Contact Method:</strong> ${contactData.contactMethod}</p>
+    <p><strong>Preferred Contact Method:</strong> ${contactData.contactMethod || 'email'}</p>
     ${contactData.subject ? `<p><strong>Subject:</strong> ${contactData.subject}</p>` : ''}
     <p><strong>Message:</strong></p>
     <p>${contactData.message.replace(/\n/g, '<br>')}</p>
@@ -51,7 +51,7 @@ New Contact Form Submission
 
 Name: ${contactData.name}
 Email: ${contactData.email}
-Preferred Contact Method: ${contactData.contactMethod}
+Preferred Contact Method: ${contactData.contactMethod || 'email'}
 ${contactData.subject ? `Subject: ${contactData.subject}` : ''}
 
 Message:
