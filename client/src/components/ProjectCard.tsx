@@ -1,12 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-
-interface Project {
-  title: string;
-  subtitle: string;
-  image: string;
-  tags?: string[];
-}
+import { type Project } from '@shared/schema';
 
 interface ProjectCardProps {
   project: Project;
